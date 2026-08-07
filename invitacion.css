@@ -1,0 +1,434 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Luckiest Guy', cursive;
+    color:#3b3b3b;
+    overflow-x:hidden;
+    background-image:url("Img-Inv/fundo.png");
+    background-repeat:repeat;
+    background-size:350px;
+    background-attachment:fixed;
+}
+
+/*==========================
+        CONTENEDOR
+==========================*/
+
+main{
+
+    width:min(1100px,92%);
+
+    margin:40px auto;
+
+    background:rgba(255,255,255,.92);
+
+    backdrop-filter:blur(5px);
+
+    border-radius:35px;
+
+    padding:60px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.20);
+
+}
+
+
+/*==========================
+        SECCIONES
+==========================*/
+
+section{
+
+    padding:55px 0;
+
+}
+
+
+/*==========================
+        LOGO
+==========================*/
+
+section:first-child{
+
+    text-align:center;
+
+}
+
+section:first-child img{
+
+    width:430px;
+
+    max-width:90%;
+
+    margin-bottom:25px;
+
+}
+
+
+/*==========================
+        TITULOS
+==========================*/
+
+h1{
+
+    font-size:4rem;
+
+    color:#F6B500;
+
+    font-weight:800;
+
+    margin-bottom:15px;
+
+}
+
+h2{
+
+    font-size:2rem;
+
+    color:#D49A00;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+h3{
+
+    font-size:1.4rem;
+
+    font-weight:600;
+
+    color:#555;
+
+    margin-bottom:10px;
+
+}
+
+p{
+
+    font-size:1.15rem;
+
+    line-height:1.9;
+
+}
+
+
+/*==========================
+        TABLAS
+==========================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+td{
+
+    vertical-align:middle;
+
+    padding:15px;
+
+}
+
+
+/*==========================
+        IMÁGENES
+==========================*/
+
+td img{
+
+    display:block;
+
+    margin:auto;
+
+    transition:.35s;
+
+}
+
+td img:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+/* Pikachu */
+
+section:nth-of-type(2) table{
+
+    width:100%;
+
+    table-layout:fixed;
+
+}
+
+section:nth-of-type(2) td:first-child{
+
+    width:40%;
+
+    text-align:left;
+
+}
+
+section:nth-of-type(2) td:last-child{
+
+    width:60%;
+
+    padding-left:20px;
+
+    text-align:right;
+
+    padding-right:50px;
+
+}
+
+section:nth-of-type(2) img{
+
+    width:250px;
+
+    margin-left:0;
+
+}
+
+
+/* Bulbasaur */
+
+section:nth-of-type(3) img{
+
+    width:240px;
+
+}
+
+
+/* Squirtle y Psyduck */
+
+section:nth-of-type(4) img{
+
+    width:190px;
+
+}
+
+
+/*==========================
+        BOTONES
+==========================*/
+
+a{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:16px 38px;
+
+    border-radius:50px;
+
+    background:#FFD33D;
+
+    color:#222;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    font-size:18px;
+
+    border:3px solid #D49A00;
+
+    transition:.30s;
+
+}
+
+a:hover{
+
+    transform:translateY(-4px);
+
+    background:#F6B500;
+
+    box-shadow:0 10px 20px rgba(246,181,0,.4);
+
+}
+
+
+/*==========================
+        LINEA
+==========================*/
+
+hr{
+
+    width:75%;
+
+    margin:auto;
+
+    border:none;
+
+    height:2px;
+
+    background:#F6D24B;
+
+}
+
+
+/*==========================
+      ÚLTIMA SECCIÓN
+==========================*/
+
+section:last-child{
+
+    text-align:center;
+
+}
+
+section:last-child h2{
+
+    font-size:3rem;
+
+}
+
+.countdown-box{
+    margin-top:30px;
+    display:inline-block;
+    background:#fff4b8;
+    border:3px solid #f2c94c;
+    border-radius:24px;
+    padding:24px 26px;
+    box-shadow:0 12px 24px rgba(246,181,0,.18);
+}
+
+.countdown-title{
+    text-align:center;
+    font-size:1.1rem;
+    font-weight:700;
+    color:#333;
+    margin-bottom:18px;
+}
+
+.countdown{
+    display:flex;
+    gap:14px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    min-width:82px;
+    background:#fff;
+    border-radius:16px;
+    padding:12px 10px;
+    border:2px solid #f5d75a;
+    text-align:center;
+}
+
+.time-box span{
+    display:block;
+    font-size:2rem;
+    font-weight:800;
+    color:#111;
+    line-height:1;
+}
+
+.time-box small{
+    display:block;
+    margin-top:8px;
+    font-size:.7rem;
+    letter-spacing:1px;
+    color:#666;
+    text-transform:uppercase;
+}
+
+
+/*==========================
+        RESPONSIVE
+==========================*/
+
+@media(max-width:900px){
+
+    main{
+
+        padding:30px;
+
+        width:95%;
+
+    }
+
+    table,
+    tbody,
+    tr,
+    td{
+
+        display:block;
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    td{
+
+        padding:10px;
+
+    }
+
+    td img{
+
+        margin:25px auto;
+
+    }
+
+    section:nth-of-type(2) img{
+
+        width:190px;
+
+    }
+
+    section:nth-of-type(3) img{
+
+        width:190px;
+
+    }
+
+    section:nth-of-type(4) img{
+
+        width:150px;
+
+    }
+
+    h1{
+
+        font-size:2.7rem;
+
+    }
+
+    h2{
+
+        font-size:1.7rem;
+
+    }
+
+    h3{
+
+        font-size:1.2rem;
+
+    }
+
+    p{
+
+        font-size:1rem;
+
+    }
+
+}
