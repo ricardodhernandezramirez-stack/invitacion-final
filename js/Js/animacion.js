@@ -4,6 +4,21 @@ const impacto = document.getElementById("impacto");
 const flash = document.getElementById("flash");
 const sonidoVueltas = document.getElementById("clickFinal");
 const sonidoAbrir = document.getElementById("sonidoCaptura");
+let audioHabilitado = false;
+
+function activarAudio() {
+    if (audioHabilitado) return;
+    audioHabilitado = true;
+
+    [sonidoVueltas, sonidoAbrir].forEach(audio => {
+        if (!audio) return;
+        audio.muted = false;
+        audio.volume = 1;
+    });
+}
+
+document.addEventListener("pointerdown", activarAudio, { once: true });
+document.addEventListener("keydown", activarAudio, { once: true });
 
 function reproducirSonido(audio) {
     if (!audio) return;
