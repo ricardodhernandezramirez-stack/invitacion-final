@@ -389,6 +389,16 @@ section:last-child h2{
 
     }
 
+    section:nth-of-type(2) td:first-child,
+    section:nth-of-type(2) td:last-child{
+
+        width:100%;
+        text-align:center;
+        padding-left:0;
+        padding-right:0;
+
+    }
+
     section:nth-of-type(2) img{
 
         width:190px;
