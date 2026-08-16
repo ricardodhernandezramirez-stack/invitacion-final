@@ -107,6 +107,9 @@ function iniciarAnimacion() {
     }, 5200);
 
     setTimeout(() => {
+        try{
+            sessionStorage.setItem('animationPlayed','1');
+        }catch(e){}
         window.location.href = "invitacion.html";
     }, 6300);
 }

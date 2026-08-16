@@ -4,6 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Invitación Pokémon</title>
+    <script>
+    (function(){
+        try{
+            var played = sessionStorage.getItem('animationPlayed');
+            var ref = document.referrer || '';
+            if(!played && ref.indexOf('index.html') === -1 && location.pathname.indexOf('index.html') === -1){
+                location.replace('index.html');
+            } else {
+                try{ sessionStorage.removeItem('animationPlayed'); }catch(e){}
+            }
+        }catch(e){}
+    })();
+    </script>
     <link rel="stylesheet" href="invitacion.css">
 </head>
 <body>
@@ -18,7 +31,7 @@
 
             <h2>Al cumpleaños de</h2>
 
-            <h1>Kamil</h1>
+            <h1>10 años de kamil</h1>
 
             <p>
                 Ven a celebrar conmigo una tarde llena de diversión,
@@ -43,7 +56,7 @@
 
                     <td>
 
-                        <h2>📅 Fecha</h2>
+                        <h2>Fecha</h2>
 
                         <h3>19 de Septiembre</h3>
 
@@ -174,6 +187,8 @@
     <audio id="pokesound" src="sonido/pokesound.mp3" autoplay loop></audio>
 
     <script src="js/Js/calendario.js"></script>
+
+    
 
 </body>
 </html>
